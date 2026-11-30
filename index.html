@@ -7,7 +7,7 @@
 
   <title>T-Works | Web Development & Website Creation — Calina Tiron</title>
   <meta name="title" content="T-Works | Web Development & Website Creation — Calina Tiron">
-  <meta name="description" content="T-Works: modern web development, website creation, and digital solutions. Projects: vicecityhub.eu, whatscr.eu, LowGem, Unreal Engine 5.8 horror game. Discord: t1ron | Email: tiron@tironc.it.">
+  <meta name="description" content="T-Works: modern web development, website creation, and digital solutions. Projects: vicecityhub.eu, whatscr.eu, LowGem horror game. Discord: t1ron | Email: tiron@tironc.it.">
   <meta name="keywords" content="t-works, tworks, T-Works, t-works.it, vicecityhub, vicecityhub.eu, whatscr, whatscr.eu, LowGem, Unreal Engine 5.8, horror game, web development, website creation, web developer, custom websites, websites for startups, websites for companies, Calina Tiron, calina tiron, Tiron C, tiron c, T1ron, t1ron, Apache, 4ltiron, tironcalina, calinaboss, web programming, professional web development">
   <meta name="author" content="Calina Tiron (T-Works)">
   <meta name="creator" content="Calina Tiron">
@@ -20,13 +20,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="T-Works">
   <meta property="og:title" content="T-Works | Web Development & Website Creation">
-  <meta property="og:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem, Unreal Engine 5.8 horror game.">
+  <meta property="og:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem horror game.">
   <meta property="og:url" content="https://t-works.it/">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="T-Works | Web Development & Website Creation">
-  <meta name="twitter:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem, Unreal Engine 5.8 horror game. Discord: t1ron | Email: tiron@tironc.it">
+  <meta name="twitter:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem horror game. Discord: t1ron | Email: tiron@tironc.it">
   <meta name="twitter:url" content="https://t-works.it/">
 
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -57,7 +57,7 @@
         "founder": {
           "@id": "https://t-works.it/#founder"
         },
-        "description": "T-Works is a web development studio creating fast, modern, and bespoke websites for businesses, startups, and agencies. Projects include vicecityhub.eu, whatscr.eu, LowGem, and Unreal Engine 5.8 horror game development.",
+        "description": "T-Works is a web development studio creating fast, modern, and bespoke websites for businesses, startups, and agencies. Projects include vicecityhub.eu, whatscr.eu, and LowGem horror game.",
         "areaServed": "Worldwide",
         "knowsAbout": [
           "Website Creation",
@@ -66,7 +66,8 @@
           "Websites for Startups",
           "Websites for Agencies",
           "Frontend Web Development",
-          "Unreal Engine 5.8"
+          "Unreal Engine 5.8",
+          "Game Development"
         ],
         "contactPoint": [
           {
@@ -219,7 +220,7 @@
       margin: 0;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
 
     .projects-list li {
@@ -239,6 +240,93 @@
 
     .projects-list li a:hover {
       opacity: 0.6;
+    }
+
+    /* Wikipedia-style minimalist preview tooltip */
+    .preview-trigger {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+      color: #222;
+    }
+
+    .preview-box {
+      visibility: hidden;
+      opacity: 0;
+      position: absolute;
+      bottom: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(4px);
+      background: #ffffff;
+      color: #222;
+      border: 1px solid #e2e2e2;
+      border-radius: 8px;
+      padding: 12px 14px;
+      width: 230px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.45;
+      text-align: left;
+      z-index: 100;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    }
+
+    .preview-box::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 6px;
+      border-style: solid;
+      border-color: #ffffff transparent transparent transparent;
+    }
+
+    .preview-box::before {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 7px;
+      border-style: solid;
+      border-color: #e2e2e2 transparent transparent transparent;
+    }
+
+    .preview-tag {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #888;
+      margin-bottom: 2px;
+    }
+
+    .preview-name {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: #111;
+      margin-bottom: 4px;
+    }
+
+    .preview-desc {
+      display: block;
+      color: #555;
+      font-size: 12.5px;
+    }
+
+    .preview-trigger:hover .preview-box,
+    .preview-trigger:focus .preview-box {
+      visibility: visible;
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
 
     .works-info {
@@ -277,8 +365,7 @@
       <ul>
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
-        <li>development of LowGem</li>
-        <li>Unreal Engine 5.8 horror game (in development)</li>
+        <li>LowGem — Psychological horror game in Unreal Engine 5.8 (in development)</li>
         <li>developed a restaurant management software</li>
         <li>made 10+ websites to agencies</li>
       </ul>
@@ -300,8 +387,16 @@
       <ul class="projects-list">
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
-        <li>development of LowGem</li>
-        <li>Unreal Engine 5.8 horror game (in development)</li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            LowGem
+            <span class="preview-box">
+              <span class="preview-tag">Unreal Engine 5.8</span>
+              <span class="preview-name">LowGem</span>
+              <span class="preview-desc">Psychological horror game currently in development.</span>
+            </span>
+          </span>
+        </li>
       </ul>
 
       <div class="works-info">
