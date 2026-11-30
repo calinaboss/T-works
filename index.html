@@ -242,7 +242,6 @@
       opacity: 0.6;
     }
 
-    /* Wikipedia-style minimalist preview tooltip */
     .preview-trigger {
       position: relative;
       display: inline-block;
@@ -254,79 +253,30 @@
     }
 
     .preview-box {
-      visibility: hidden;
-      opacity: 0;
+      display: none;
       position: absolute;
-      bottom: calc(100% + 10px);
+      bottom: calc(100% + 8px);
       left: 50%;
-      transform: translateX(-50%) translateY(4px);
+      transform: translateX(-50%);
       background: #ffffff;
       color: #222;
-      border: 1px solid #e2e2e2;
-      border-radius: 8px;
-      padding: 12px 14px;
-      width: 230px;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      border: 1px solid #222;
+      border-radius: 0;
+      padding: 6px 10px;
+      width: max-content;
+      max-width: 250px;
       font-size: 13px;
       font-weight: 400;
-      line-height: 1.45;
-      text-align: left;
+      line-height: 1.4;
+      text-align: center;
       z-index: 100;
       pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
-    }
-
-    .preview-box::after {
-      content: "";
-      position: absolute;
-      top: 100%;
-      left: 50%;
-      transform: translateX(-50%);
-      border-width: 6px;
-      border-style: solid;
-      border-color: #ffffff transparent transparent transparent;
-    }
-
-    .preview-box::before {
-      content: "";
-      position: absolute;
-      top: 100%;
-      left: 50%;
-      transform: translateX(-50%);
-      border-width: 7px;
-      border-style: solid;
-      border-color: #e2e2e2 transparent transparent transparent;
-    }
-
-    .preview-tag {
-      display: block;
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: #888;
-      margin-bottom: 2px;
-    }
-
-    .preview-name {
-      display: block;
-      font-size: 14px;
-      font-weight: 600;
-      color: #111;
-      margin-bottom: 4px;
-    }
-
-    .preview-desc {
-      display: block;
-      color: #555;
-      font-size: 12.5px;
+      white-space: normal;
     }
 
     .preview-trigger:hover .preview-box,
     .preview-trigger:focus .preview-box {
-      visibility: visible;
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
+      display: block;
     }
 
     .works-info {
@@ -365,7 +315,7 @@
       <ul>
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
-        <li>LowGem — Psychological horror game in Unreal Engine 5.8 (in development)</li>
+        <li>LowGem — a horror game im currently working on in UE 5.8</li>
         <li>developed a restaurant management software</li>
         <li>made 10+ websites to agencies</li>
       </ul>
@@ -390,11 +340,7 @@
         <li>
           <span class="preview-trigger" tabindex="0">
             LowGem
-            <span class="preview-box">
-              <span class="preview-tag">Unreal Engine 5.8</span>
-              <span class="preview-name">LowGem</span>
-              <span class="preview-desc">Psychological horror game currently in development.</span>
-            </span>
+            <span class="preview-box">a horror game im currently working on in UE 5.8</span>
           </span>
         </li>
       </ul>
