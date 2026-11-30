@@ -7,8 +7,8 @@
 
   <title>T-Works | Web Development & Website Creation — Calina Tiron</title>
   <meta name="title" content="T-Works | Web Development & Website Creation — Calina Tiron">
-  <meta name="description" content="T-Works: modern web development, website creation, and digital solutions. Projects: vicecityhub.eu, whatscr.eu, LowGem horror game. Discord: t1ron | Email: tiron@tironc.it.">
-  <meta name="keywords" content="t-works, tworks, T-Works, t-works.it, vicecityhub, vicecityhub.eu, whatscr, whatscr.eu, LowGem, Unreal Engine 5.8, horror game, web development, website creation, web developer, custom websites, websites for startups, websites for companies, Calina Tiron, calina tiron, Tiron C, tiron c, T1ron, t1ron, Apache, 4ltiron, tironcalina, calinaboss, web programming, professional web development">
+  <meta name="description" content="T-Works: modern web development, website creation, and digital solutions. Projects: vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger. Discord: t1ron | Email: tiron@tironc.it.">
+  <meta name="keywords" content="t-works, tworks, T-Works, t-works.it, vicecityhub, vicecityhub.eu, whatscr, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger, web development, website creation, web developer, custom websites, websites for startups, websites for companies, Calina Tiron, calina tiron, Tiron C, tiron c, T1ron, t1ron, Apache, 4ltiron, tironcalina, calinaboss, web programming, professional web development">
   <meta name="author" content="Calina Tiron (T-Works)">
   <meta name="creator" content="Calina Tiron">
   <meta name="publisher" content="T-Works">
@@ -20,13 +20,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="T-Works">
   <meta property="og:title" content="T-Works | Web Development & Website Creation">
-  <meta property="og:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem horror game.">
+  <meta property="og:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger.">
   <meta property="og:url" content="https://t-works.it/">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="T-Works | Web Development & Website Creation">
-  <meta name="twitter:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem horror game. Discord: t1ron | Email: tiron@tironc.it">
+  <meta name="twitter:description" content="Modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, PyKlogger. Discord: t1ron | Email: tiron@tironc.it">
   <meta name="twitter:url" content="https://t-works.it/">
 
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -57,7 +57,7 @@
         "founder": {
           "@id": "https://t-works.it/#founder"
         },
-        "description": "T-Works is a web development studio creating fast, modern, and bespoke websites for businesses, startups, and agencies. Projects include vicecityhub.eu, whatscr.eu, and LowGem horror game.",
+        "description": "T-Works is a web development studio creating fast, modern, and bespoke websites for businesses, startups, and agencies. Projects include vicecityhub.eu, whatscr.eu, LowGem, finerigem, EzScreenRec, and PyKlogger.",
         "areaServed": "Worldwide",
         "knowsAbout": [
           "Website Creation",
@@ -65,9 +65,7 @@
           "Custom Web Development",
           "Websites for Startups",
           "Websites for Agencies",
-          "Frontend Web Development",
-          "Unreal Engine 5.8",
-          "Game Development"
+          "Frontend Web Development"
         ],
         "contactPoint": [
           {
@@ -208,29 +206,30 @@
       font-size: 15px;
       font-weight: 500;
       color: #555;
-      margin: 0 0 10px 0;
+      margin: 0 0 14px 0;
       text-align: center;
     }
 
-    .projects-list {
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 24px;
       list-style: none;
       padding: 0;
       margin: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
       width: 100%;
+      max-width: 440px;
+      justify-content: center;
     }
 
-    .projects-list li {
+    .projects-grid li {
       color: #222;
       font-size: 16px;
       font-weight: 500;
       text-align: center;
     }
 
-    .projects-list li a {
+    .projects-grid li a {
       color: #222;
       font-size: 16px;
       font-weight: 500;
@@ -316,6 +315,9 @@
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
         <li>LowGem — a horror game im currently working on in UE 5.8</li>
+        <li>finerigem — simple webapp that has many countdowns and a random name selector</li>
+        <li>EzScreenRec — simple screen recorder app using electron</li>
+        <li>PyKlogger — Simple keylogger with python using pynput</li>
         <li>developed a restaurant management software</li>
         <li>made 10+ websites to agencies</li>
       </ul>
@@ -334,13 +336,31 @@
 
     <div class="projects">
       <p class="projects-title">personal projects:</p>
-      <ul class="projects-list">
+      <ul class="projects-grid">
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
         <li>
           <span class="preview-trigger" tabindex="0">
             LowGem
             <span class="preview-box">a horror game im currently working on in UE 5.8</span>
+          </span>
+        </li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            finerigem
+            <span class="preview-box">simple webapp that has many countdowns and a random name selector</span>
+          </span>
+        </li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            EzScreenRec
+            <span class="preview-box">simple screen recorder app using electron</span>
+          </span>
+        </li>
+        <li>
+          <span class="preview-trigger" tabindex="0">
+            PyKlogger
+            <span class="preview-box">Simple keylogger with python using pynput</span>
           </span>
         </li>
       </ul>
