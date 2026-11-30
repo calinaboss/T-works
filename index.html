@@ -8,7 +8,7 @@
   <title>T-Works | Web Development & Website Creation — Calina Tiron</title>
   <meta name="title" content="T-Works | Web Development & Website Creation — Calina Tiron">
   <meta name="description" content="T-Works: modern web development, website creation, and digital solutions. Personal projects: vicecityhub.eu and whatscr.eu. Discord: t1ron | Email: tiron@tironc.it.">
-  <meta name="keywords" content="t-works, tworks, T-Works, t-works.it, vicecityhub, vicecityhub.eu, whatscr, whatscr.eu, web development, website creation, web developer, custom websites, websites for startups, websites for companies, Calina Tiron, calina tiron, Tiron C, tiron c, T1ron, t1ron, Apache, 4ltiron, tironcalina, calinaboss, web programming, professional web development">
+  <meta name="keywords" content="t-works, tworks, T-Works, t-works.it, vicecityhub, vicecityhub.eu, whatscr, whatscr.eu, fireos, web development, website creation, web developer, custom websites, websites for startups, websites for companies, Calina Tiron, calina tiron, Tiron C, tiron c, T1ron, t1ron, Apache, 4ltiron, tironcalina, calinaboss, web programming, professional web development">
   <meta name="author" content="Calina Tiron (T-Works)">
   <meta name="creator" content="Calina Tiron">
   <meta name="publisher" content="T-Works">
@@ -57,14 +57,14 @@
         "founder": {
           "@id": "https://t-works.it/#founder"
         },
-        "description": "T-Works is a web development studio creating fast, modern, and bespoke websites for businesses, startups, and individuals. Projects include vicecityhub.eu and whatscr.eu.",
+        "description": "T-Works is a web development studio creating fast, modern, and bespoke websites for businesses, startups, and agencies. Projects include vicecityhub.eu, whatscr.eu, and restaurant management software (fireos).",
         "areaServed": "Worldwide",
         "knowsAbout": [
           "Website Creation",
           "Web Development",
           "Custom Web Development",
           "Websites for Startups",
-          "Websites for Businesses",
+          "Websites for Agencies",
           "Frontend Web Development"
         ],
         "contactPoint": [
@@ -145,7 +145,33 @@
       background: #fafafa;
       color: #222;
       margin: 0;
-      padding: 40px;
+      padding: 40px 24px;
+      box-sizing: border-box;
+    }
+
+    /* Centratura da PC / Desktop */
+    @media (min-width: 768px) {
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px;
+      }
+
+      main {
+        max-width: 620px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .projects-list {
+        align-items: center;
+      }
     }
 
     h1 {
@@ -209,6 +235,20 @@
       opacity: 0.6;
     }
 
+    .works-info {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .works-info p {
+      margin: 0;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.5;
+    }
+
     .sr-only {
       position: absolute;
       width: 1px;
@@ -227,10 +267,12 @@
     <article>
       <h2>T-Works — Web Development & Website Creation</h2>
       <p>T-Works (t-works.it) is a web development studio founded by Calina Tiron.</p>
-      <p>Personal Projects:</p>
+      <p>Personal Projects & Works:</p>
       <ul>
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
+        <li>Custom restaurant management software (fireos project)</li>
+        <li>Made 10+ websites to agencies</li>
       </ul>
       <p>Contacts:</p>
       <ul>
@@ -251,6 +293,11 @@
         <li><a href="https://vicecityhub.eu" target="_blank" rel="noopener">vicecityhub.eu</a></li>
         <li><a href="https://whatscr.eu" target="_blank" rel="noopener">whatscr.eu</a></li>
       </ul>
+
+      <div class="works-info">
+        <p>developed a restaurant management software (fireos project)</p>
+        <p>made 10+ websites to agencies</p>
+      </div>
     </div>
   </main>
 
